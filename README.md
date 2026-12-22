@@ -4,24 +4,11 @@
 Machine learning model jo Pakistan ke gharon ki sale price andazan batata hai
 (city, location, size, bedrooms aur baths se).
 
-**Live app:** [link baad mein lagayein]
-
 ## Dataset
-- Source: [Kaggle dataset ka naam aur link]
+- Source: Zameen.com Property Data Pakistan 2023
+- link [ameen.com Property Data Pakistan 2023](https://www.kaggle.com/datasets/muhammadzafeer/zameen-com-property-data-pakistan-2023)
 - Original size: 16,044 listings, 6 columns (city, location, price, bedrooms, baths, size)
 - Size sq ft mein hai (1 Marla ≈ 225 sq ft)
-
-## Data cleaning
-| Step | Rows |
-|---|---|
-| Original data | 16,044 |
-| Duplicates hataye | [number] |
-| 0 price/size/bedrooms/baths hataye | [number] |
-| City-wise price per sq ft outliers (5%-95%) | [number] |
-| Final data | 8,609 |
-
-- Kam aane wali locations (10 se kam listings) ek `other` group mein.
-- Final data mein 198 unique locations.
 
 ## Method
 1. EDA: price, city, location, size aur correlation ka analysis
@@ -39,23 +26,6 @@ Machine learning model jo Pakistan ke gharon ki sale price andazan batata hai
 | MAPE | 18.6% |
 
 Model: Random Forest (200 trees). Scores test data par hain.
-
-## Limitations
-- Scores cleaned listings par hain. Outlier cleaning split se pehle hui.
-- Ghar ki age, condition aur facilities data mein nahi hain.
-- Mehnge gharon par ghalti zyada hoti hai.
-- Price sirf andazan hai, asal qeemat nahi.
-
-## Files
-- `house_price_model.ipynb`: poora analysis aur model
-- `app.py`: Streamlit app
-- `data/zameen.csv`: dataset
-
-## Run locally
-```
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## Tools
 Python, pandas, scikit-learn, Streamlit
